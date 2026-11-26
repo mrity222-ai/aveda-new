@@ -42,25 +42,11 @@ const platforms = [
     status: 'Upcoming',
   },
   {
-    slug: 'waas-engine',
-    name: 'Aveda WaaS (Website as a Service)',
-    desc: 'Continuous digital presence managed as a product, providing ultra-fast Next.js architecture, edge deployment, instant maintenance, and continuous performance tuning.',
+    slug: 'web-development-engine',
+    name: 'Web & Platform Development',
+    desc: 'High-performance websites and digital platforms built on Next.js with integrated WhatsApp automation, lead forms, ROI calculators, and SEO optimization.',
     link: '/services/web-development',
     status: 'Live',
-  },
-  {
-    slug: 'political-intelligence',
-    name: 'Political Campaign AI Intelligence',
-    desc: 'Spatial voter analytics, voter sentiment mapping, and automated campaign intelligence platform built for strategic political campaign dominance.',
-    link: '/services/political-campaigning',
-    status: 'Live',
-  },
-  {
-    slug: 'media-making-branding-political',
-    name: 'Media Making & Branding Political',
-    desc: 'AI-driven media synthesis, political video creation, digital branding war-rooms, and multi-platform narrative control engineered for high-impact election campaigns.',
-    link: '/contact?service=Media-Making-Branding-Political',
-    status: 'Upcoming',
   },
 ];
 

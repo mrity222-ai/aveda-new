@@ -1,117 +1,75 @@
 'use client';
 
-import React, { useEffect, useRef, useState } from 'react';
+import React, { useEffect } from 'react';
+import { motion, type Variants } from 'framer-motion';
 import { cn } from '@/lib/utils';
+import { usePathname } from 'next/navigation';
 
 interface ScrollRevealProps {
   children: React.ReactNode;
   className?: string;
   variant?: 'fade-up' | 'fade-down' | 'fade-left' | 'fade-right' | 'zoom-in' | 'fade';
-  delay?: number; // delay in ms: 0, 100, 200, 300, 500, 700
+  delay?: number; // delay in ms
   duration?: number; // duration in ms
   threshold?: number;
   once?: boolean;
 }
+
+const variantMap: Record<string, Variants> = {
+  'fade-up': {
+    hidden: { opacity: 0, y: 32 },
+    visible: { opacity: 1, y: 0 },
+  },
+  'fade-down': {
+    hidden: { opacity: 0, y: -32 },
+    visible: { opacity: 1, y: 0 },
+  },
+  'fade-left': {
+    hidden: { opacity: 0, x: 36 },
+    visible: { opacity: 1, x: 0 },
+  },
+  'fade-right': {
+    hidden: { opacity: 0, x: -36 },
+    visible: { opacity: 1, x: 0 },
+  },
+  'zoom-in': {
+    hidden: { opacity: 0, scale: 0.94 },
+    visible: { opacity: 1, scale: 1 },
+  },
+  fade: {
+    hidden: { opacity: 0 },
+    visible: { opacity: 1 },
+  },
+};
 
 export default function ScrollReveal({
   children,
   className,
   variant = 'fade-up',
   delay = 0,
-  duration = 700,
+  duration = 650,
   threshold = 0.1,
   once = true,
 }: ScrollRevealProps) {
-  const [isVisible, setIsVisible] = useState(false);
-  const ref = useRef<HTMLDivElement>(null);
-
-  useEffect(() => {
-    const observer = new IntersectionObserver(
-      ([entry]) => {
-        if (entry.isIntersecting) {
-          setIsVisible(true);
-          if (once && ref.current) {
-            observer.unobserve(ref.current);
-          }
-        } else if (!once) {
-          setIsVisible(false);
-        }
-      },
-      {
-        threshold,
-        rootMargin: '0px 0px -40px 0px',
-      }
-    );
-
-    if (ref.current) {
-      observer.observe(ref.current);
-    }
-
-    return () => {
-      if (ref.current) {
-        observer.unobserve(ref.current);
-      }
-    };
-  }, [threshold, once]);
-
-  // Variant base styles
-  const getInitialClass = () => {
-    switch (variant) {
-      case 'fade-up':
-        return 'opacity-0 translate-y-10';
-      case 'fade-down':
-        return 'opacity-0 -translate-y-10';
-      case 'fade-left':
-        return 'opacity-0 translate-x-12';
-      case 'fade-right':
-        return 'opacity-0 -translate-x-12';
-      case 'zoom-in':
-        return 'opacity-0 scale-95';
-      case 'fade':
-        return 'opacity-0';
-      default:
-        return 'opacity-0 translate-y-10';
-    }
-  };
-
-  const getVisibleClass = () => {
-    switch (variant) {
-      case 'fade-up':
-      case 'fade-down':
-        return 'opacity-100 translate-y-0';
-      case 'fade-left':
-      case 'fade-right':
-        return 'opacity-100 translate-x-0';
-      case 'zoom-in':
-        return 'opacity-100 scale-100';
-      case 'fade':
-        return 'opacity-100';
-      default:
-        return 'opacity-100 translate-y-0';
-    }
-  };
+  const selectedVariants = variantMap[variant] || variantMap['fade-up'];
 
   return (
-    <div
-      ref={ref}
-      style={{
-        transitionDuration: `${duration}ms`,
-        transitionDelay: `${delay}ms`,
-        transitionTimingFunction: 'cubic-bezier(0.16, 1, 0.3, 1)',
-        willChange: 'opacity, transform',
+    <motion.div
+      initial="hidden"
+      whileInView="visible"
+      viewport={{ once, amount: threshold }}
+      variants={selectedVariants}
+      transition={{
+        duration: duration / 1000,
+        delay: delay / 1000,
+        ease: [0.16, 1, 0.3, 1], // Apple & Stripe standard smooth cubic bezier
       }}
-      className={cn(
-        'transition-all',
-        isVisible ? getVisibleClass() : getInitialClass(),
-        className
-      )}
+      className={cn(className)}
     >
       {children}
-    </div>
+    </motion.div>
   );
 }
-
-import { usePathname } from 'next/navigation';
 
 /**
  * Global Scroll Observer component to automatically animate elements with `data-scroll-reveal`

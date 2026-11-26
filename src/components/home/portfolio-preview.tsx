@@ -31,7 +31,7 @@ export default function AboutUs() {
               </h2>
             </div>
             <p className="font-inter text-base sm:text-lg lg:text-xl text-slate-600 leading-relaxed font-normal">
-              Aveda Technologies is a premier AI Automation and Custom Software Company. Having delivered <strong>5+ completed client projects</strong>, we also power enterprises with <strong>3 proprietary SaaS products</strong> — including our flagship <strong>Marketing Automation Engine</strong>, <strong>HRMS (Human Resource Management System)</strong>, and <strong>AI Sales CRM</strong>. From Lucknow, Delhi-NCR, to global markets, we build scalable software tailored for business growth.
+              Aveda Technologies is a premier AI Automation and Custom Software Company. Having delivered <strong>6+ completed client projects</strong>, we also power enterprises with <strong>3 proprietary SaaS products</strong> — including our flagship <strong>Marketing Automation Engine</strong>, <strong>HRMS (Human Resource Management System)</strong>, and <strong>AI Sales CRM</strong>. From Solar & Clean Energy to Hospitality and Fintech, we build scalable software tailored for business growth.
             </p>
             <div className="flex flex-wrap items-center justify-center md:justify-start gap-4">
               <div className="flex items-center gap-3 rounded-full border border-neutral-200 bg-neutral-50 px-5 py-2.5 shadow-sm">

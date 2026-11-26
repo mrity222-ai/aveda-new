@@ -9,6 +9,72 @@ import { cn } from '@/lib/utils';
 
 export const showcaseProjects = [
   {
+    title: 'Raghav Rasoi',
+    category: 'Food & Restaurant',
+    subCategory: 'Verified Client Project',
+    description:
+      'Direct online ordering platform & catering portal. Cut third-party aggregator commissions to 0% with instant WhatsApp order automation.',
+    image: '/pot/food.png',
+    techs: ['Restaurant Portal', 'Online Orders', 'WhatsApp Booking', 'Zero Commission'],
+    isFeatured: true,
+    websiteUrl: 'https://raghavrasoi.com/',
+  },
+  {
+    title: 'ONS Sustainable Energy Solutions',
+    category: 'Solar EPC',
+    subCategory: 'Verified Client Project',
+    description:
+      'Leading Solar EPC Company in India specializing in Residential, Commercial & Industrial Solar power installations with interactive ROI calculations.',
+    image: '/pot/ONS Sustainable Energy.png',
+    techs: ['Solar EPC', 'Industrial Solar', 'Green Energy', 'India'],
+    isFeatured: false,
+    websiteUrl: 'https://ons.co.in/',
+  },
+  {
+    title: 'Sky Renewable',
+    category: 'Renewable Energy',
+    subCategory: 'Verified Client Project',
+    description:
+      'A Complete Solar Solution delivering turn-key solar power plants, green energy engineering, and automated technical quote pipelines.',
+    image: '/pot/sky renewable.png',
+    techs: ['Complete Solar', 'Renewables', 'Turnkey Solutions'],
+    isFeatured: false,
+    websiteUrl: 'https://skyrenewable.in/',
+  },
+  {
+    title: 'Shiv Mahaluxmi Solar Energy',
+    category: 'Solar Energy',
+    subCategory: 'Verified Client Project',
+    description:
+      'Best Solar Company in Meerut providing premier Rooftop Solar Systems for Residential, Commercial & Industrial setups with top local search rankings.',
+    image: '/pot/shiv mahaluxmi.png',
+    techs: ['Solar EPC', 'Rooftop Installer', 'Clean Energy', 'Meerut'],
+    isFeatured: false,
+    websiteUrl: 'https://shivmahaluxmisolar.com/',
+  },
+  {
+    title: 'VLOXIA',
+    category: 'SaaS & Cloud',
+    subCategory: 'Verified Client Project',
+    description:
+      'Modern cloud and enterprise SaaS platform built for workflow acceleration, seamless self-serve user onboarding, and robust performance.',
+    image: '/pot/sa.png',
+    techs: ['SaaS Platform', 'Workflow Automation', 'Next.js App', 'Cloud Tech'],
+    isFeatured: false,
+    websiteUrl: 'https://vloxia.in/',
+  },
+  {
+    title: 'The Stock Times',
+    category: 'Fintech & Media',
+    subCategory: 'Verified Client Project',
+    description:
+      'High-speed financial and stock market news media portal delivering real-time market analysis and retail investor intelligence.',
+    image: '/pot/ca.png',
+    techs: ['Stock News', 'Market Insights', 'High Concurrency', 'Media Portal'],
+    isFeatured: false,
+    websiteUrl: 'https://thestocktimes.online/',
+  },
+  {
     title: 'Marketing Automation Engine',
     category: 'Proprietary SaaS',
     subCategory: 'SaaS Product 1',
@@ -16,8 +82,8 @@ export const showcaseProjects = [
       'Our proprietary multi-channel marketing automation platform that automates WhatsApp broadcasts, lead nurturing, and CRM sync.',
     image: '/pot/saas.png',
     techs: ['SaaS Product', 'WhatsApp API', 'Lead Nurturing', 'Automated ROI'],
-    isFeatured: true,
-    websiteUrl: '/contact?service=Marketing-Automation-SaaS',
+    isFeatured: false,
+    websiteUrl: '/products',
   },
   {
     title: 'HRMS Workplace Management SaaS',
@@ -28,40 +94,7 @@ export const showcaseProjects = [
     image: '/pot/erp.png',
     techs: ['SaaS Product', 'HRMS Automation', 'Payroll Engine', 'Workplace AI'],
     isFeatured: false,
-    websiteUrl: '/contact?service=HRMS-SaaS',
-  },
-  {
-    title: 'Shiv Mahaluxmi Solar Energy',
-    category: 'Solar Energy',
-    subCategory: 'Client Project',
-    description:
-      'Best Solar Company in Meerut providing premier Rooftop Solar Systems for Residential, Commercial & Industrial setups.',
-    image: '/pot/shiv mahaluxmi.png',
-    techs: ['Solar EPC', 'Rooftop Installer', 'Clean Energy', 'Meerut'],
-    isFeatured: false,
-    websiteUrl: 'https://shivmahaluxmisolar.com/',
-  },
-  {
-    title: 'ONS Sustainable Energy Solutions',
-    category: 'Solar EPC',
-    subCategory: 'Client Project',
-    description:
-      'Leading Solar EPC Company in India specializing in Residential, Commercial & Industrial Solar power installations.',
-    image: '/pot/ONS Sustainable Energy.png',
-    techs: ['Solar EPC', 'Industrial Solar', 'Green Energy', 'India'],
-    isFeatured: false,
-    websiteUrl: 'https://ons.co.in/',
-  },
-  {
-    title: 'Sky Renewable',
-    category: 'Renewable Energy',
-    subCategory: 'Client Project',
-    description:
-      'A Complete Solar Solution delivering turn-key solar power plants, green energy engineering, and maintenance.',
-    image: '/pot/sky renewable.png',
-    techs: ['Complete Solar', 'Renewables', 'Turnkey Solutions'],
-    isFeatured: false,
-    websiteUrl: 'https://skyrenewable.in/',
+    websiteUrl: '/products',
   },
   {
     title: 'AI Sales CRM & Lead Intelligence',
@@ -72,7 +105,7 @@ export const showcaseProjects = [
     image: '/pot/ai.png',
     techs: ['AI Sales CRM', 'Predictive AI', 'Lead Qualification'],
     isFeatured: false,
-    websiteUrl: '/contact?service=AI-CRM-SaaS',
+    websiteUrl: '/products',
   },
 ];
 
@@ -97,7 +130,7 @@ export default function PortfolioPreview() {
         <div className="flex flex-col md:flex-row items-start md:items-end justify-between gap-8 mb-6">
           <div className="max-w-3xl">
             <Badge variant="outline" className="mb-4 border-red-200 text-red-700 bg-red-50">
-              5+ Delivered Projects & 3 Proprietary SaaS Products
+              6+ Verified Projects & 3 Proprietary SaaS Products
             </Badge>
 
             <h2 className="font-soehne text-2xl sm:text-3xl lg:text-4xl font-bold tracking-tight text-slate-950 leading-[1.2]">

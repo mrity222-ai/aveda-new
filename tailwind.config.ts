@@ -18,8 +18,9 @@ export default {
       fontFamily: {
         sans: ['var(--font-inter)', 'Inter', '-apple-system', 'BlinkMacSystemFont', 'sans-serif'],
         body: ['var(--font-inter)', 'Inter', '-apple-system', 'BlinkMacSystemFont', 'sans-serif'],
-        headline: ['var(--font-soehne)', 'Söhne', 'Soehne', '-apple-system', 'BlinkMacSystemFont', 'SF Pro Display', 'Inter', 'sans-serif'],
-        soehne: ['var(--font-soehne)', 'Söhne', 'Soehne', '-apple-system', 'BlinkMacSystemFont', 'SF Pro Display', 'Inter', 'sans-serif'],
+        heading: ['var(--font-heading)', 'Plus Jakarta Sans', '-apple-system', 'BlinkMacSystemFont', 'sans-serif'],
+        headline: ['var(--font-heading)', 'Plus Jakarta Sans', 'Söhne', '-apple-system', 'BlinkMacSystemFont', 'SF Pro Display', 'Inter', 'sans-serif'],
+        soehne: ['var(--font-heading)', 'Plus Jakarta Sans', 'Söhne', '-apple-system', 'BlinkMacSystemFont', 'SF Pro Display', 'Inter', 'sans-serif'],
       },
       colors: {
         background: 'hsl(var(--background))',

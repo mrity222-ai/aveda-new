@@ -39,20 +39,24 @@
 
     --radius: 1rem;
 
-    --font-inter: var(--font-inter), sans-serif;
-    --font-soehne: 'Söhne', 'Soehne', -apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Inter', system-ui, sans-serif;
+    --font-inter: var(--font-inter), 'Inter', sans-serif;
+    --font-heading: var(--font-heading), 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+    --font-soehne: var(--font-heading), 'Plus Jakarta Sans', 'Söhne', -apple-system, BlinkMacSystemFont, sans-serif;
   }
 }
 
 @layer utilities {
+  .font-heading {
+    font-family: var(--font-heading);
+  }
   .font-soehne {
-    font-family: var(--font-soehne);
+    font-family: var(--font-heading);
   }
   .font-inter {
     font-family: var(--font-inter);
   }
   .headline-minimal {
-    font-family: var(--font-soehne);
+    font-family: var(--font-heading);
     font-weight: 300;
     letter-spacing: -0.05em;
     line-height: 0.95;
@@ -77,7 +81,7 @@
   }
 
   h1, h2, h3, h4, h5, h6, .font-headline {
-    font-family: var(--font-soehne), 'Söhne', 'Soehne', -apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Inter', system-ui, sans-serif;
+    font-family: var(--font-heading), 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
     font-weight: 300;
     letter-spacing: -0.05em;
     line-height: 0.95;

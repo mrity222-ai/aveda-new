@@ -91,7 +91,7 @@ export default function HeroSection() {
 
         {/* Subtitle / Description */}
         <p className="font-inter mt-6 max-w-2xl mx-auto text-base sm:text-lg lg:text-xl text-slate-300 font-normal leading-relaxed">
-          It is a long established fact that a reader will be distracted by the readable content of a page when looking at its layout. The point of using Lorem Ipsum.
+          Hum Solar, EV aur Local Businesses ke liye high-converting websites, WhatsApp automation aur AI calling agents banate hain. Zyada qualified leads, kam manual kaam aur measurable growth.
         </p>
 
         {/* Start Your Project CTA Button */}
@@ -113,7 +113,7 @@ export default function HeroSection() {
       <div className="relative z-10 w-full mt-auto">
         <div className="text-center mb-6">
           <span className="text-[11px] sm:text-xs font-bold uppercase tracking-[0.25em] text-slate-400">
-            TRUSTED BY AMAZING BRANDS
+            TECHNOLOGIES & PLATFORMS WE BUILD WITH
           </span>
         </div>
 

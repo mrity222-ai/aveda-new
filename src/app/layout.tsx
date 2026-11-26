@@ -1,5 +1,5 @@
 import type { Metadata } from 'next';
-import { Inter } from 'next/font/google';
+import { Inter, Plus_Jakarta_Sans } from 'next/font/google';
 import './globals.css';
 import { cn } from '@/lib/utils';
 import { Toaster } from '@/components/ui/toaster';
@@ -13,6 +13,12 @@ const inter = Inter({
   subsets: ['latin'],
   variable: '--font-inter',
   weight: ['400', '500', '600', '700'],
+});
+
+const plusJakartaSans = Plus_Jakarta_Sans({
+  subsets: ['latin'],
+  variable: '--font-heading',
+  weight: ['500', '600', '700', '800'],
 });
 
 export const metadata: Metadata = {
@@ -77,7 +83,7 @@ export const metadata: Metadata = {
 };
 
 import { GlobalScrollObserver } from '@/components/common/scroll-reveal';
-
+import SmoothScroll from '@/components/common/smooth-scroll';
 import { ServicesChatbot } from '@/components/common/ai-chatbot';
 
 export default function RootLayout({
@@ -86,25 +92,28 @@ export default function RootLayout({
   children: React.ReactNode;
 }>) {
   return (
-    <html lang="en" className="dark scroll-smooth">
+    <html lang="en" className="dark">
       <head>
         <link rel="icon" href="/favicon.ico" sizes="any" />
       </head>
       <body
         className={cn(
           'min-h-screen bg-background font-sans antialiased',
-          inter.variable
+          inter.variable,
+          plusJakartaSans.variable
         )}
       >
-        <GlobalScrollObserver />
-        <div className="relative flex min-h-dvh flex-col">
-          <Header />
-          <main className="flex-1">{children}</main>
-          <Footer />
-        </div>
-        <Toaster />
-        <ServicesChatbot />
-        <WhatsAppButton />
+        <SmoothScroll>
+          <GlobalScrollObserver />
+          <div className="relative flex min-h-dvh flex-col">
+            <Header />
+            <main className="flex-1">{children}</main>
+            <Footer />
+          </div>
+          <Toaster />
+          <ServicesChatbot />
+          <WhatsAppButton />
+        </SmoothScroll>
         <Script 
           src="https://www.googletagmanager.com/gtag/js?id=G-DCG5F1GKQH" 
           strategy="afterInteractive" 

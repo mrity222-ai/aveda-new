@@ -7,7 +7,6 @@ import {
   Palette,
   TrendingUp,
   Bot,
-  Vote,
   Globe,
   MoveRight,
   ArrowRight,
@@ -40,16 +39,16 @@ import ScrollReveal from '@/components/common/scroll-reveal';
 export const metadata: Metadata = {
   title: 'Our Services | Aveda Technologies',
   description:
-    'Explore the end-to-end digital, AI, web, and political growth solutions offered by Aveda Technologies—from WaaS to AI automation.',
+    'Explore verified digital engineering, AI automation, high-performance web development, and growth solutions by Aveda Technologies.',
   openGraph: {
     title: 'Our Services | Aveda Technologies',
     description:
-      'Explore the end-to-end digital, AI, web, and political growth solutions offered by Aveda Technologies—from WaaS to AI automation.',
+      'Explore verified digital engineering, AI automation, high-performance web development, and growth solutions by Aveda Technologies.',
   },
   twitter: {
     title: 'Our Services | Aveda Technologies',
     description:
-      'Explore the end-to-end digital, AI, web, and political growth solutions offered by Aveda Technologies—from WaaS to AI automation.',
+      'Explore verified digital engineering, AI automation, high-performance web development, and growth solutions by Aveda Technologies.',
   },
 };
 
@@ -251,7 +250,7 @@ export default function ServicesPage() {
 
           {/* Bento Grid */}
           <div className="grid grid-cols-1 md:grid-cols-3 gap-6 auto-rows-[300px]">
-            {/* Card 1: Featured WaaS */}
+            {/* Card 1: Web Development */}
             <Link
               href="/services/web-development"
               className="group relative rounded-[24px] overflow-hidden border border-neutral-200/80 bg-white p-8 flex flex-col justify-end transition-all duration-500 hover:-translate-y-1.5 hover:border-purple-500/40 hover:shadow-2xl hover:shadow-purple-500/10 col-span-1 md:col-span-2 row-span-1 md:row-span-2 shadow-sm"
@@ -259,7 +258,7 @@ export default function ServicesPage() {
               <div className="absolute inset-0 z-0 overflow-hidden">
                 <img
                   src="https://lh3.googleusercontent.com/aida-public/AB6AXuBKUKzZCddt986oSej1m_HWJkSC-YBjAk1FL2SWxqoS9YLrDLy6SeoIQqE6D5RXlm16d4oEYxkRL5T-s-3qYKCDjxe0WWw0uMlCPFjHw19NZKHKYXnBOFSMWncUdbJz-Yb3YNloDk9leHwpYAc6RtuVwFg94LMVB7Sfm5NbLkBbJiGuFvsF6Ux-HnPDrA2sR6I4-VFeeBBF7EHeHRLedmWgp4MZObH_G2rbN7lFJapzAdvq3Ij6YGU5qw"
-                  alt="Website as a Service"
+                  alt="Web Development & Packages"
                   className="w-full h-full object-cover opacity-75 transition-transform duration-700 group-hover:scale-105"
                 />
                 <div className="absolute inset-0 bg-gradient-to-t from-slate-950 via-slate-950/70 to-transparent" />
@@ -425,37 +424,6 @@ export default function ServicesPage() {
                 </h3>
                 <div className="inline-flex items-center gap-1.5 text-purple-300 text-sm font-medium group-hover:text-white transition-colors">
                   <span>Explore</span>
-                  <MoveRight className="w-4 h-4 transition-transform group-hover:translate-x-1" />
-                </div>
-              </div>
-            </Link>
-
-            {/* Card 7: Political Campaigning with AI */}
-            <Link
-              href="/services/political-campaigning"
-              className="group relative rounded-[24px] overflow-hidden border border-neutral-200/80 bg-white p-8 flex flex-col justify-end transition-all duration-500 hover:-translate-y-1.5 hover:border-purple-500/40 hover:shadow-2xl hover:shadow-purple-500/10 col-span-1 md:col-span-3 row-span-1 shadow-sm"
-            >
-              <div className="absolute inset-0 z-0 overflow-hidden">
-                <img
-                  src="https://lh3.googleusercontent.com/aida-public/AB6AXuAijQMi-oblA_pEAW8v4Eoj7rEV07yVAS0f7TPIrBbzYFjNwlk2J6TWN_B17hm1mQM780-z4Aa2U4wEOieBzUfrkDyNmWIK0c1oZZN98KU-d4SeLC3PxX_BIJdC7FMRBkdSF624IlaszeLnRCFXlBDMMjuR6jriuzm0ItNuDWPNUG-3NSLhnWZKBaQ5L0viXIXCqYRyC5lSmFid_FE0qJSPOlBXkjv3UJ7n-YLuYoI-tMLKmRAqH9PdcA"
-                  alt="Political Campaigning with AI"
-                  className="w-full h-full object-cover opacity-65 transition-transform duration-700 group-hover:scale-105"
-                />
-                <div className="absolute inset-0 bg-gradient-to-r from-slate-950 via-slate-950/70 to-transparent" />
-              </div>
-
-              <div className="relative z-10 w-full md:w-1/2">
-                <span className="px-3.5 py-1 rounded-full text-xs font-semibold bg-blue-600 text-white border border-blue-400 inline-block mb-3 shadow-sm">
-                  Enterprise
-                </span>
-                <h3 className="font-soehne text-3xl font-light text-white mb-2 tracking-[-0.03em]">
-                  Political Campaigning with AI
-                </h3>
-                <p className="font-inter text-neutral-200 text-sm mb-4 hidden md:block">
-                  Leverage predictive models and spatial analytics for strategic dominance.
-                </p>
-                <div className="inline-flex items-center gap-2 text-purple-300 font-semibold text-sm group-hover:text-white transition-colors">
-                  <span>Explore Service</span>
                   <MoveRight className="w-4 h-4 transition-transform group-hover:translate-x-1" />
                 </div>
               </div>

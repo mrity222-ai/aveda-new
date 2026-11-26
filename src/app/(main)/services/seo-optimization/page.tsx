@@ -14,7 +14,6 @@ import {
   Search,
   ImageIcon,
   Bookmark,
-  Award,
   ScanSearch,
   Crosshair,
   Rocket,
@@ -59,7 +58,7 @@ export default function SeoOptimizationPage() {
     { icon: ImageIcon, title: 'GEO Tagged Content & Images' },
     { icon: TrendingUp, title: 'Map Pack Ranking Optimization' },
     { icon: Bookmark, title: 'Local Citations & Directory Listings' },
-    { icon: Award, title: 'Review & Reputation Management' },
+    { icon: Star, title: 'Review & Reputation Management' },
   ];
 
   const roadmapSteps = [

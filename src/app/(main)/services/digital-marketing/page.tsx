@@ -78,20 +78,20 @@ export default function DigitalMarketingPage() {
         </div>
       </section>
 
-      {/* Stats Section */}
+      {/* Value Pillars Section */}
       <section className="py-6 border-b border-slate-200 bg-[#f8fafc]">
         <div className="container max-w-7xl mx-auto px-6 grid grid-cols-1 sm:grid-cols-3 gap-6 text-center">
           <div className="p-6 rounded-2xl border border-slate-200 bg-white shadow-xs">
-            <h3 className="font-soehne text-2xl font-bold text-slate-950">100K+</h3>
-            <p className="font-inter text-xs text-slate-600 uppercase tracking-wider font-semibold mt-1">Targeted Reach</p>
+            <h3 className="font-soehne text-xl sm:text-2xl font-bold text-slate-950">Targeted Ads</h3>
+            <p className="font-inter text-xs text-slate-600 uppercase tracking-wider font-semibold mt-1">High-Intent Local Leads</p>
           </div>
           <div className="p-6 rounded-2xl border border-slate-200 bg-white shadow-xs">
-            <h3 className="font-soehne text-2xl font-bold text-red-600">200%</h3>
-            <p className="font-inter text-xs text-slate-600 uppercase tracking-wider font-semibold mt-1">Average Client ROI</p>
+            <h3 className="font-soehne text-xl sm:text-2xl font-bold text-red-600">Full Tracking</h3>
+            <p className="font-inter text-xs text-slate-600 uppercase tracking-wider font-semibold mt-1">Pixel, GA4 & WhatsApp</p>
           </div>
           <div className="p-6 rounded-2xl border border-slate-200 bg-white shadow-xs">
-            <h3 className="font-soehne text-2xl font-bold text-slate-950">50+</h3>
-            <p className="font-inter text-xs text-slate-600 uppercase tracking-wider font-semibold mt-1">Active Global Campaigns</p>
+            <h3 className="font-soehne text-xl sm:text-2xl font-bold text-slate-950">Zero Markups</h3>
+            <p className="font-inter text-xs text-slate-600 uppercase tracking-wider font-semibold mt-1">Transparent Direct Ad Spend</p>
           </div>
         </div>
       </section>

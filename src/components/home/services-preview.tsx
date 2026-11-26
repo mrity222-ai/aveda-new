@@ -56,14 +56,6 @@ const capabilitiesServices = [
     desc: 'Transform business operations with autonomous AI agents, voice calling bots, WhatsApp CRM automation, and LLM integrations.',
     image: '/ins/sleek_modern_manufacturing_facility_with_advanced_robotics_clean_white_floors.png',
   },
-  {
-    title: 'Political Campaigning with AI',
-    slug: 'political-campaigning',
-    href: '/services/political-campaigning',
-    subtitle: 'Voter Analytics, Spatial Intelligence & Targeted Outreach',
-    desc: 'AI-powered voter sentiment mapping, automated voter outreach, and strategic data intelligence for high-impact campaigns.',
-    image: '/ins/modern_political_campaign_headquarters_with_minimalis.png',
-  },
 ];
 
 export default function ServicesPreview() {

@@ -22,19 +22,19 @@ const data = {
     {
       "id": "blog-tech-trends",
       "description": "An abstract image representing technology trends.",
-      "imageUrl": "/ins/a.jpg",
+      "imageUrl": "/ins/clean_minimalist_software_dashboard_interface_on_a_sleek.png",
       "imageHint": "tech trends"
     },
     {
       "id": "blog-ai-business",
       "description": "An image of a robot and a human shaking hands.",
-      "imageUrl": "/ins/b.jpg",
+      "imageUrl": "/ins/sleek_modern_manufacturing_facility_with_advanced_robotics_clean_white_floors.png",
       "imageHint": "ai business"
     },
     {
       "id": "blog-marketing-strategies",
       "description": "A chessboard with pieces, symbolizing strategy.",
-      "imageUrl": "/ins/c.jpg",
+      "imageUrl": "/ins/luxury_corporate_office_skyscraper_interior_with_glass_w.png",
       "imageHint": "marketing strategy"
     },
     {
@@ -52,7 +52,7 @@ const data = {
     {
       "id": "blog-brain-city",
       "description": "A glowing red 3D brain-city hybrid illustration",
-      "imageUrl": "/ins/a.jpg",
+      "imageUrl": "/ins/clean_minimalist_software_dashboard_interface_on_a_sleek.png",
       "imageHint": "brain city"
     },
     {

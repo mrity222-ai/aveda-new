@@ -113,8 +113,8 @@ export default function Footer() {
           <div className="space-y-3">
             <p className="font-semibold text-white text-sm mb-3 uppercase tracking-wider">Company</p>
             <p><Link href="/about" className="hover:text-red-500 transition-colors">About Aveda</Link></p>
-            <p><Link href="/partners" className="hover:text-red-500 transition-colors font-medium">Technology Partners</Link></p>
-            <p><Link href="/works" className="hover:text-red-500 transition-colors">Case Studies</Link></p>
+            <p><Link href="/works" className="hover:text-red-500 transition-colors">Portfolio</Link></p>
+            <p><Link href="/case-studies" className="hover:text-red-500 transition-colors font-medium">Case Studies</Link></p>
             <p><Link href="/products" className="hover:text-red-500 transition-colors">SaaS Products</Link></p>
             <p><Link href="/contact" className="hover:text-red-500 transition-colors">Contact Us</Link></p>
           </div>

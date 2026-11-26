@@ -18,7 +18,6 @@ const categories = [
   'All',
   'AI & Automation',
   'Digital & Performance Marketing',
-  'Political Campaign Intelligence',
   'SEO & Growth',
   'Web & App Trends',
 ];
@@ -78,7 +77,7 @@ export default function InsidesPage() {
               Thought Leadership & Case Studies
             </h2>
             <p className="font-inter text-base sm:text-lg lg:text-xl text-slate-600 font-normal leading-relaxed">
-              Explore deep dives into AI engineering, performance marketing, political sentiment analytics, and enterprise web solutions.
+              Explore deep dives into AI engineering, performance marketing, business automation, and high-performance web development.
             </p>
           </div>
 

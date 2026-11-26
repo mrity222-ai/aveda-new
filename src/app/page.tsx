@@ -4,7 +4,6 @@ import AiCallingAgents from '@/components/home/ai-calling-agents';
 import IndustriesMarquee from '@/components/home/industries-marquee';
 import AiAutomationPreview from '@/components/home/ai-automation-preview';
 import AboutUs from '@/components/home/portfolio-preview';
-import VideoSection from '@/components/home/video-section';
 import PortfolioPreview from '@/components/home/why-choose-us';
 import SuccessStoriesSection from '@/components/home/success-stories';
 import InsightsSection from '@/components/home/insights-section';
@@ -34,10 +33,6 @@ export default function Home() {
       
       <ScrollReveal variant="fade-up" delay={100}>
         <AboutUs />
-      </ScrollReveal>
-      
-      <ScrollReveal variant="fade-up" delay={100}>
-        <VideoSection />
       </ScrollReveal>
       
       <ScrollReveal variant="fade-up" delay={100}>

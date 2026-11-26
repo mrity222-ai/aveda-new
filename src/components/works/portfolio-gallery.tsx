@@ -12,11 +12,10 @@ import { ExternalLink, ArrowUpRight, Sparkles, Lightbulb, BookOpen, Layers } fro
 
 const categories = [
   'All',
-  'Solar & Energy',
-  'Healthcare',
-  'SaaS & AI Tools',
-  'Web & E-Commerce',
-  'Education & Travel',
+  'Solar & Clean Energy',
+  'Food & Restaurant',
+  'Fintech & Media',
+  'SaaS & AI Platforms',
 ];
 
 export default function PortfolioGallery() {
@@ -24,20 +23,17 @@ export default function PortfolioGallery() {
 
   const filteredProjects = useMemo(() => {
     if (activeCategory === 'All') return portfolioProjects;
-    if (activeCategory === 'Solar & Energy') {
+    if (activeCategory === 'Solar & Clean Energy') {
       return portfolioProjects.filter((p) => p.category === 'Solar EPC' || p.tags.some(t => t.toLowerCase().includes('solar')));
     }
-    if (activeCategory === 'Healthcare') {
-      return portfolioProjects.filter((p) => p.tags.some(t => t.toLowerCase().includes('health')));
+    if (activeCategory === 'Food & Restaurant') {
+      return portfolioProjects.filter((p) => p.category === 'Food & Hospitality' || p.tags.some(t => t.toLowerCase().includes('restaurant')));
     }
-    if (activeCategory === 'SaaS & AI Tools') {
-      return portfolioProjects.filter((p) => p.category === 'AI Tools' || p.tags.includes('SaaS'));
+    if (activeCategory === 'Fintech & Media') {
+      return portfolioProjects.filter((p) => p.category === 'Finance & Media' || p.tags.some(t => t.toLowerCase().includes('stock')));
     }
-    if (activeCategory === 'Web & E-Commerce') {
-      return portfolioProjects.filter((p) => p.category === 'Web/App' || p.category === 'UI/UX Design');
-    }
-    if (activeCategory === 'Education & Travel') {
-      return portfolioProjects.filter((p) => p.tags.some(t => t.toLowerCase().includes('travel') || t.toLowerCase().includes('school')));
+    if (activeCategory === 'SaaS & AI Platforms') {
+      return portfolioProjects.filter((p) => p.category === 'SaaS & AI Tools' || p.tags.some(t => t.toLowerCase().includes('saas')));
     }
     return portfolioProjects;
   }, [activeCategory]);

@@ -9,7 +9,7 @@ import {
   Sun,
   Building2,
   Rocket,
-  Plane,
+  Utensils,
   Factory,
   Home,
   MoveRight,
@@ -17,68 +17,68 @@ import {
 
 const marqueeCards = [
   {
-    title: 'Healthcare',
-    icon: HeartPulse,
-    desc: 'Secure patient portals, telemedicine platforms, and advanced diagnostic AI integrations.',
-    bgImage: '/ins/high_end_professional_photography_of_a_modern_medica.png',
-    iconColor: 'text-red-600',
-    href: '/contact?service=Healthcare-Solutions',
-  },
-  {
-    title: 'Education',
-    icon: GraduationCap,
-    desc: 'LMS platforms, student analytics, and immersive virtual learning environments.',
-    bgImage: '/ins/modern_university_architecture_or_a_high_tech_classroom_wit.png',
-    iconColor: 'text-red-500',
-    href: '/contact?service=Education-Solutions',
-  },
-  {
-    title: 'Energy & Solar',
+    title: 'Solar & Clean Energy',
     icon: Sun,
-    desc: 'Smart grid monitoring, sustainability reporting dashboards, and IoT integrations.',
+    desc: 'Rooftop solar booking portals, commercial EPC websites, and automated lead capture with subsidy calculators.',
     bgImage: '/ins/a_field_of_sleek_solar_panels_under_a_clear_sky_with_a.png',
     iconColor: 'text-amber-500',
     href: '/contact?service=Solar-Solutions',
   },
   {
-    title: 'Finance & Banking',
-    icon: Building2,
-    desc: 'High-frequency trading platforms, secure payment gateways, and automated risk analysis.',
-    bgImage: '/ins/luxury_corporate_office_skyscraper_interior_with_glass_w.png',
-    iconColor: 'text-indigo-500',
-    href: '/contact?service=Enterprise-Solutions',
+    title: 'Restaurants & Cloud Kitchens',
+    icon: Utensils,
+    desc: 'Direct online food ordering platforms, digital menus, WhatsApp booking triggers, and 0% commission delivery workflows.',
+    bgImage: '/pot/food.png',
+    iconColor: 'text-orange-500',
+    href: '/contact?service=Restaurant-Solutions',
   },
   {
-    title: 'Startups & SaaS',
+    title: 'Fintech & Media Portals',
+    icon: Building2,
+    desc: 'High-speed financial news platforms, real-time stock analytics, high-traffic media feeds, and investor dashboards.',
+    bgImage: '/ins/luxury_corporate_office_skyscraper_interior_with_glass_w.png',
+    iconColor: 'text-indigo-500',
+    href: '/contact?service=Finance-Solutions',
+  },
+  {
+    title: 'Startups & Cloud SaaS',
     icon: Rocket,
-    desc: 'MVP engineering, scalable multi-tenant SaaS platforms, and automated CI/CD workflows.',
+    desc: 'High-performance Next.js web applications, self-serve onboarding, multi-tenant workflows, and automated billing.',
     bgImage: '/ins/clean_minimalist_software_dashboard_interface_on_a_sleek.png',
     iconColor: 'text-rose-500',
     href: '/contact?service=SaaS-Solutions',
   },
   {
-    title: 'Travel & Aviation',
-    icon: Plane,
-    desc: 'Dynamic booking engines, luxury tour package managers, and AI itinerary generators.',
-    bgImage: '/ins/luxury_travel_scene_a_wing_of_a_private_jet_over_clouds_or_a.png',
-    iconColor: 'text-sky-500',
-    href: '/contact?service=Travel-Solutions',
+    title: 'Healthcare & Clinics',
+    icon: HeartPulse,
+    desc: 'Doctor appointment systems, OPD scheduling, patient enquiry routing, and HIPAA-ready medical record portals.',
+    bgImage: '/ins/high_end_professional_photography_of_a_modern_medica.png',
+    iconColor: 'text-red-600',
+    href: '/contact?service=Healthcare-Solutions',
   },
   {
-    title: 'Manufacturing',
-    icon: Factory,
-    desc: 'Smart factory automation, IoT tracking, inventory intelligence, and custom ERPs.',
-    bgImage: '/ins/sleek_modern_manufacturing_facility_with_advanced_robotics_clean_white_floors.png',
-    iconColor: 'text-emerald-500',
-    href: '/contact?service=Manufacturing-Solutions',
+    title: 'Education & Academies',
+    icon: GraduationCap,
+    desc: 'Student admission portals, course catalogs, automated notifications, and virtual learning management systems.',
+    bgImage: '/ins/modern_university_architecture_or_a_high_tech_classroom_wit.png',
+    iconColor: 'text-red-500',
+    href: '/contact?service=Education-Solutions',
   },
   {
-    title: 'Real Estate',
+    title: 'Real Estate & Builders',
     icon: Home,
-    desc: 'Property catalogs, 3D virtual tours, instant inquiry captures, and CRM integrations.',
+    desc: 'Property listing catalogs, virtual showcase tours, instant lead qualification, and CRM integrations.',
     bgImage: '/ins/high_end_real_estate_architectural_photography_of_a_mini.png',
     iconColor: 'text-teal-500',
     href: '/contact?service=RealEstate-Solutions',
+  },
+  {
+    title: 'Custom Enterprise Solutions',
+    icon: Factory,
+    desc: 'Bespoke ERP software, smart inventory intelligence, WhatsApp CRM synchronization, and tailored business platforms.',
+    bgImage: '/ins/sleek_modern_manufacturing_facility_with_advanced_robotics_clean_white_floors.png',
+    iconColor: 'text-emerald-500',
+    href: '/contact?service=Custom-Solutions',
   },
 ];
 
@@ -96,7 +96,7 @@ export default function IndustriesMarquee() {
           </span>
         </h2>
         <p className="font-inter text-slate-950 text-xs sm:text-sm max-w-2xl mx-auto leading-relaxed">
-          We build websites, AI automation, CRM systems, and digital platforms tailored for every business sector.
+          Specialized in <strong>Solar & Clean Energy</strong>, <strong>Restaurants & Cloud Kitchens</strong>, and <strong>Fintech & SaaS Platforms</strong>. Aur bhi industries ke liye custom software, websites aur AI automation solutions.
         </p>
       </div>
 

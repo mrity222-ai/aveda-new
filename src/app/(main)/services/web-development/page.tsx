@@ -1,21 +1,19 @@
-
 import type { Metadata } from 'next';
 import WebDevelopmentClient from './client';
 
 export const metadata: Metadata = {
-  title: 'Website as a Service (WaaS) | Managed Website Subscriptions starting ₹1,499/mo',
-  description: 'Launch a professional business website in days—not months. Complete website, hosting, maintenance, SSL security, unlimited updates, and dedicated technical support starting from ₹1,499/Month.',
+  title: 'Professional Websites for Growing Businesses | Packages from ₹15,000 | Aveda Technologies',
+  description: 'Lead-generating websites with WhatsApp, calculators and automation, built for solar, EV, restaurants, clinics, real estate and local businesses. One-time packages from ₹15,000 with optional monthly care.',
   openGraph: {
-    title: 'Website as a Service (WaaS) | Managed Website Subscriptions starting ₹1,499/mo',
-    description: 'Launch a professional business website in days—not months. Complete website, hosting, maintenance, SSL security, unlimited updates, and dedicated technical support starting from ₹1,499/Month.',
+    title: 'Professional Websites for Growing Businesses | Packages from ₹15,000 | Aveda Technologies',
+    description: 'Lead-generating websites with WhatsApp, calculators and automation, built for solar, EV, restaurants, clinics, real estate and local businesses. One-time packages from ₹15,000 with optional monthly care.',
   },
   twitter: {
-    title: 'Website as a Service (WaaS) | Managed Website Subscriptions starting ₹1,499/mo',
-    description: 'Launch a professional business website in days—not months. Complete website, hosting, maintenance, SSL security, unlimited updates, and dedicated technical support starting from ₹1,499/Month.',
+    title: 'Professional Websites for Growing Businesses | Packages from ₹15,000 | Aveda Technologies',
+    description: 'Lead-generating websites with WhatsApp, calculators and automation, built for solar, EV, restaurants, clinics, real estate and local businesses. One-time packages from ₹15,000 with optional monthly care.',
   }
 };
 
 export default function WebDevelopmentPage() {
     return <WebDevelopmentClient />;
 }
-

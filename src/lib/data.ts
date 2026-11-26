@@ -11,7 +11,6 @@ import {
   Search,
   Smartphone,
   Users,
-  Vote,
 } from 'lucide-react';
 
 const findImage = (id: string): ImagePlaceholder => {
@@ -110,14 +109,6 @@ export const services = [
     details: ['Custom AI/ML Models', 'AI-powered Chatbots', 'Business Process Automation', 'Data Analytics'],
     imageId: 'service-ai',
   },
-  {
-    slug: 'political-campaigning',
-    title: 'Political Campaigning with AI',
-    description: 'Winning elections in the digital age requires data-driven precision. We use AI to analyze voter sentiment, predict trends, and optimize campaign outreach for maximum impact.',
-    icon: Vote,
-    details: ['Voter Sentiment Analysis', 'AI-driven Ad Targeting', 'Narrative Monitoring', 'Digital Outreach Strategy'],
-    imageId: 'service-political'
-  }
 ];
 
 export const whyChooseUs = [
@@ -144,34 +135,76 @@ export const whyChooseUs = [
 ];
 
 export const stats = [
-  { value: '2+', label: 'Years of Experience' },
-  { value: '5+', label: 'Projects Delivered' },
-  { value: '98%', label: 'Client Satisfaction' },
-  { value: '3+', label: 'Industries Served' },
+  { value: '6+', label: 'Delivered Projects' },
+  { value: '3', label: 'Proprietary SaaS Solutions' },
+  { value: '10–15 Days', label: 'Average Launch Timeline' },
+  { value: '100%', label: 'Client Code Ownership' },
 ];
 
-export const portfolioProjects = [
+export interface CaseStudyProject {
+  slug: string;
+  title: string;
+  subtitle?: string;
+  clientName?: string;
+  location?: string;
+  description: string;
+  tags: string[];
+  category: string;
+  websiteUrl: string;
+  isExternal?: boolean;
+  challenge?: string;
+  solution?: string;
+  features?: string[];
+  result?: string;
+  resultBadge?: string;
+  image: {
+    id: string;
+    description: string;
+    imageUrl: string;
+    imageHint: string;
+  };
+}
+
+export const portfolioProjects: CaseStudyProject[] = [
   {
-    slug: 'shiv-mahaluxmi-solar',
-    title: 'Shiv Mahaluxmi Solar Energy',
-    description: 'Best Solar Company in Meerut | Rooftop Solar Installer for Commercial & Residential.',
-    tags: ['Solar Energy', 'Rooftop Solar'],
-    category: 'Solar EPC',
-    websiteUrl: 'https://shivmahaluxmisolar.com/',
+    slug: 'raghav-rasoi',
+    title: 'Raghav Rasoi',
+    subtitle: 'Pure Veg Restaurant & Cloud Kitchen Online Ordering',
+    clientName: 'Raghav Rasoi Hospitality',
+    location: 'Lucknow, Uttar Pradesh',
+    description: 'Authentic Pure Veg Restaurant & Catering Services. Direct online ordering platform with WhatsApp order dispatch and 0% commission.',
+    tags: ['Restaurant', 'Online Ordering', 'WhatsApp Automation', 'Payment Gateway'],
+    category: 'Food & Hospitality',
+    websiteUrl: 'https://raghavrasoi.com/',
+    isExternal: true,
+    challenge: 'High 25–30% aggregator commissions on Swiggy and Zomato were eroding food margins, while phone order-taking was chaotic during peak dinner hours.',
+    solution: 'Engineered a direct Next.js ordering web app featuring an interactive digital menu, instant UPI and Cash on Delivery checkout, and automated WhatsApp order dispatch directly to the kitchen.',
+    features: ['Instant WhatsApp Kitchen Dispatch', 'Zero Commission Web Ordering', 'Interactive Category Menu & Add-ons', 'Mobile-First Responsive Checkout'],
+    result: 'Zero third-party commission on direct repeat orders, instantaneous customer notifications, and automated order tracking.',
+    resultBadge: '0% Commission Direct Orders',
     image: {
-      id: 'shiv-mahaluxmi',
-      description: 'Shiv Mahaluxmi Solar Energy',
-      imageUrl: '/pot/shiv mahaluxmi.png',
-      imageHint: 'solar rooftop installer website',
+      id: 'raghav-rasoi',
+      description: 'Raghav Rasoi Online Food Ordering Platform',
+      imageUrl: '/pot/food.png',
+      imageHint: 'restaurant online ordering website',
     },
   },
   {
     slug: 'ons-sustainable-energy',
     title: 'ONS Sustainable Energy Solutions',
-    description: 'Solar EPC Company in India | Residential, Commercial & Industrial Solar.',
-    tags: ['Solar EPC', 'Sustainable Energy'],
+    subtitle: 'Industrial & Commercial Solar EPC Power Systems',
+    clientName: 'ONS Sustainable Energy Ltd',
+    location: 'Delhi NCR & North India',
+    description: 'Leading Solar EPC Company in India | Residential, Commercial & Industrial Solar power installations with interactive ROI calculations.',
+    tags: ['Solar EPC', 'Sustainable Energy', 'Industrial Solar', 'Savings Calculator'],
     category: 'Solar EPC',
     websiteUrl: 'https://ons.co.in/',
+    isExternal: true,
+    challenge: 'Industrial & commercial solar prospects require intricate estimations regarding roof capacity, capital expenditure, and subsidy payback before engaging sales reps.',
+    solution: 'Designed a modern solar corporate portal equipped with an interactive Solar ROI & Electricity Savings Calculator, capturing high-intent inquiries with pre-filled plant capacity data.',
+    features: ['Solar ROI & Subsidy Calculator', 'Industrial Project Portfolio Showcase', 'Automated Lead Qualification Form', 'Technical Equipment Specifications'],
+    result: 'Leads arrive pre-qualified with monthly electric bill and roof dimensions, reducing initial sales screening time by over 70%.',
+    resultBadge: 'Pre-Qualified Solar Inquiries',
     image: {
       id: 'ons-energy',
       description: 'ONS Sustainable Energy Solutions',
@@ -182,10 +215,19 @@ export const portfolioProjects = [
   {
     slug: 'sky-renewable',
     title: 'Sky Renewable',
-    description: 'A Complete Solar Solution providing turn-key solar power engineering & installations.',
-    tags: ['Renewable Energy', 'Green Tech'],
+    subtitle: 'Turn-Key Solar Power Engineering & EPC Installations',
+    clientName: 'Sky Renewable Energy',
+    location: 'North India',
+    description: 'A Complete Solar Solution delivering turn-key solar power plants, green energy engineering, and automated technical quote pipelines.',
+    tags: ['Renewable Energy', 'Complete Solar', 'Turnkey Solutions', 'Quote Automation'],
     category: 'Solar EPC',
     websiteUrl: 'https://skyrenewable.in/',
+    isExternal: true,
+    challenge: 'Sky Renewable needed an authoritative institutional web presence to qualify for municipal and corporate rooftop tenders against large national players.',
+    solution: 'Built a sleek engineering-first digital portal showcasing completed MW capacity, tier-1 panel certifications, compliance documents, and automated project quote requests.',
+    features: ['MegaWatt Installation Showcase', 'Corporate Quote Request Funnel', 'Clean Energy Certification Display', 'WhatsApp Direct Technical Helpline'],
+    result: 'Professional digital footprint allowing the company to bid confidently for multi-kilowatt institutional and commercial solar installations.',
+    resultBadge: 'Institutional Tender Readiness',
     image: {
       id: 'sky-renewable',
       description: 'Sky Renewable Solar Solutions',
@@ -194,124 +236,142 @@ export const portfolioProjects = [
     },
   },
   {
-    slug: 'ada-chikankari',
-    title: 'Helth Care',
-    description: 'Luxury e-commerce platform for a premium ethnic wear brand.',
-    tags: ['HelthTech'],
-    category: 'Web/App',
-    image: findImage('p-ada-chikankari'),
+    slug: 'shiv-mahaluxmi-solar',
+    title: 'Shiv Mahaluxmi Solar Energy',
+    subtitle: 'Rooftop Solar Solutions & PM Surya Ghar Yojana EPC',
+    clientName: 'Shiv Mahaluxmi Solar',
+    location: 'Meerut, Uttar Pradesh',
+    description: 'Best Solar Company in Meerut | Rooftop Solar Systems for Commercial & Residential with top local search rankings.',
+    tags: ['Solar Energy', 'Rooftop Solar', 'Local SEO', 'PM Surya Ghar'],
+    category: 'Solar EPC',
+    websiteUrl: 'https://shivmahaluxmisolar.com/',
+    isExternal: true,
+    challenge: 'Competing against dozens of local unorganized contractors in Meerut and Western UP, the client lacked visibility among homeowners searching for government solar subsidies.',
+    solution: 'Developed a high-speed rooftop solar website optimized for Local Google Search, featuring dedicated pages for PM Surya Ghar subsidy schemes, residential packages, and quick click-to-call buttons.',
+    features: ['PM Surya Ghar Subsidy Guide', 'Google Business Profile Synchronization', 'One-Tap Click to WhatsApp / Call', 'Real Installation Photo Gallery'],
+    result: 'Achieved high local visibility for "Best Solar Company in Meerut", generating consistent homeowner installation inquiries every week.',
+    resultBadge: 'Top Local Search Visibility',
+    image: {
+      id: 'shiv-mahaluxmi',
+      description: 'Shiv Mahaluxmi Solar Energy',
+      imageUrl: '/pot/shiv mahaluxmi.png',
+      imageHint: 'solar rooftop installer website',
+    },
+  },
+  {
+    slug: 'vloxia',
+    title: 'VLOXIA',
+    subtitle: 'Cloud SaaS Automation & Enterprise Workflow Acceleration',
+    clientName: 'VLOXIA Technologies',
+    location: 'Cloud Platform',
+    description: 'Modern SaaS & Cloud Technology Platform designed for enterprise workflow acceleration, seamless self-serve user onboarding, and robust performance.',
+    tags: ['SaaS Platform', 'Workflow Automation', 'Cloud Tech', 'Next.js App Router'],
+    category: 'SaaS & AI Tools',
+    websiteUrl: 'https://vloxia.in/',
+    isExternal: true,
+    challenge: 'A complex multi-featured software suite needed an intuitive public portal that clearly explained technical workflows without confusing prospective enterprise buyers.',
+    solution: 'Engineered an ultra-fast Next.js platform with modular feature walkthroughs, responsive interactive preview tabs, and clean self-serve onboarding pipelines.',
+    features: ['Sub-Second Page Transitions (<1.2s)', 'Interactive Feature Walkthroughs', 'Enterprise Multi-Tier Architecture', 'Self-Serve Sign-Up Funnel'],
+    result: 'Streamlined product demo experience resulting in higher visitor retention and frictionless trial sign-ups.',
+    resultBadge: 'Ultra-Fast <1.2s Load Time',
+    image: {
+      id: 'vloxia',
+      description: 'VLOXIA SaaS Platform',
+      imageUrl: '/pot/sa.png',
+      imageHint: 'modern cloud saas software portal',
+    },
+  },
+  {
+    slug: 'the-stock-times',
+    title: 'The Stock Times',
+    subtitle: 'Financial Media & Real-Time Stock Market Intelligence',
+    clientName: 'The Stock Times Media',
+    location: 'FinTech Media',
+    description: 'Premier Financial & Stock Market News Media Portal delivering real-time market analysis, stock trends, and retail investor intelligence.',
+    tags: ['FinTech Media', 'Stock News', 'High Performance', 'ISR Engine'],
+    category: 'Finance & Media',
+    websiteUrl: 'https://thestocktimes.online/',
+    isExternal: true,
+    challenge: 'A high-velocity financial publication experiencing traffic spikes needed instant page rendering without crashing or showing slow layout shifts during market hours.',
+    solution: 'Constructed a modern news portal with Next.js Incremental Static Regeneration (ISR), automated social share metadata, optimized ad placements, and fast content categorization.',
+    features: ['Sub-Second Article Rendering via ISR', 'Mobile-Optimized Financial News Feed', 'Zero Cumulative Layout Shift (CLS)', 'Automated Social Media Card Previews'],
+    result: 'Flawless performance during market-hour traffic surges with 95+ Google PageSpeed score on mobile devices.',
+    resultBadge: '95+ Mobile PageSpeed Score',
+    image: {
+      id: 'the-stock-times',
+      description: 'The Stock Times Financial Media Portal',
+      imageUrl: '/pot/ca.png',
+      imageHint: 'financial stock market media website',
+    },
+  },
+  {
+    slug: 'marketing-automation-engine',
+    title: 'Marketing Automation Engine',
+    subtitle: 'Multi-Channel WhatsApp & CRM Broadcast Engine',
+    clientName: 'Proprietary Solution by Aveda Technologies',
+    location: 'Proprietary SaaS',
+    description: 'Proprietary multi-channel marketing automation platform that automates WhatsApp broadcasts, lead nurturing, and CRM sync.',
+    tags: ['Proprietary SaaS', 'WhatsApp API', 'Lead Nurturing', 'CRM Pipeline'],
+    category: 'SaaS & AI Tools',
+    websiteUrl: '/products',
+    isExternal: false,
+    challenge: 'Service businesses needed a reliable way to automate WhatsApp messages, qualify leads, and synchronize inquiries without juggling multiple expensive SaaS subscriptions.',
+    solution: 'Built an integrated automation platform connecting Meta WhatsApp Cloud API directly with CRM lead stages, automated follow-up sequences, and team assignment.',
+    features: ['Official WhatsApp Business API Sync', 'Trigger-Based Broadcast Sequences', 'Centralized Multi-Agent Inbox', 'Live Webhook Event Attribution'],
+    result: 'Reduces manual lead follow-up effort by up to 80% while ensuring zero dropped inquiries.',
+    resultBadge: '80% Less Manual Follow-up',
+    image: {
+      id: 'marketing-saas',
+      description: 'Marketing Automation Engine',
+      imageUrl: '/pot/saas.png',
+      imageHint: 'marketing automation saas dashboard',
+    },
+  },
+  {
+    slug: 'hrms-workplace-saas',
+    title: 'HRMS Workplace Management SaaS',
+    subtitle: 'Attendance, Leave, Payroll & Employee Portal',
+    clientName: 'Proprietary Solution by Aveda Technologies',
+    location: 'Proprietary SaaS',
+    description: 'Proprietary Human Resource Management System automating attendance, leave approvals, payroll processing, and employee metrics.',
+    tags: ['Proprietary SaaS', 'HRMS Automation', 'Payroll Engine', 'Role-Based Access'],
+    category: 'SaaS & AI Tools',
+    websiteUrl: '/products',
+    isExternal: false,
+    challenge: 'Growing companies struggle with fragmented employee management using spreadsheets for attendance, leave requests, and salary calculation.',
+    solution: 'Engineered an end-to-end HRMS platform with employee self-service, geolocation punch-in, automated leave approval hierarchy, and one-click salary slip generation.',
+    features: ['Employee Self-Service Dashboard', 'Attendance & Geolocation Clock-in', 'Multi-Tier Leave Approval Hierarchy', 'Automated Payroll & Salary Slips'],
+    result: 'Eliminates payroll errors and saves HR managers over 15 hours every month on administrative paperwork.',
+    resultBadge: 'Automated Attendance & Payroll',
+    image: {
+      id: 'hrms-saas',
+      description: 'HRMS Workplace Management SaaS',
+      imageUrl: '/pot/erp.png',
+      imageHint: 'hrms enterprise dashboard software',
+    },
   },
   {
     slug: 'ai-sales-crm',
-    title: 'AI ERP',
-    description: 'AI-driven lead scoring and sales forecasting to boost team productivity.',
-    tags: ['SaaS'],
-    category: 'AI Tools',
-    image: findImage('p-ai-sales-crm'),
-  },
-  {
-    slug: 'rozana',
-    title: 'FOOD APP',
-    description: 'A mobile-first platform connecting rural consumers with local retailers.',
-    tags: ['Food Delivery'],
-    category: 'Web/App',
-    image: findImage('p-rozana'),
-  },
-  {
-    slug: 'yalla-drive',
-    title: 'School Website',
-    description: 'A travel and car rental booking app designed for the UAE market.',
-    tags: ['Travel App'],
-    category: 'WebSsite',
-    image: findImage('p-yalla-drive'),
-  },
-  {
-    slug: 'gramik-connect',
-    title: 'yoga app',
-    description: 'A digital POS and inventory management system for agricultural suppliers.',
-    tags: ['healthcare'],
-    category: 'GYM Tools',
-    image: findImage('p-gramik-connect'),
-  },
-  {
-    slug: 'b2b-seo-strategy',
-    title: 'B2B SEO Strategy',
-    description: 'Long-term SEO and content strategy that resulted in a 300% increase in organic traffic.',
-    tags: ['B2B Strategy'],
-    category: 'Web/App',
-    image: findImage('p-b2b-seo'),
-  },
-  {
-    slug: 'b2b-healthtech-ui-ux-overhaul',
-    title: 'HealthTech UI/UX Overhaul',
-    description: 'Complete redesign of a health-tech platform, focusing on user-centric design to improve patient engagement.',
-    tags: ['UI/UX', 'Healthcare', 'Design'],
-    category: 'UI/UX Design',
-    image: findImage('p-health-tech'),
-  },
-  {
-    slug: 'political-dashboard',
-    title: 'Political Dashboard',
-    description: 'AI-powered dashboard for real-time sentiment analysis and constituency monitoring.',
-    tags: ['Political Tech'],
-    category: 'Political Tech',
-    image: findImage('p-political-dashboard'),
-  },
-  {
-    slug: 'ed-tech-portal',
-    title: 'Ed-Tech Portal',
-    description: 'An online learning platform with interactive courses and student management tools.',
-    tags: ['School Website'],
-    category: 'Web/App',
-    image: findImage('p-ed-tech'),
-  },
-  {
-    slug: 'corporate-website',
-    title: 'Corporate Website',
-    description: 'A modern, professional website for a multinational financial services firm.',
-    tags: ['Corporate Website'],
-    category: 'Web/App',
-    image: findImage('p-corporate-website'),
-  },
-  {
-    slug: 'yoga-app',
-    title: 'Yoga App',
-    description: 'A mobile app offering guided yoga sessions, progress tracking, and community features.',
-    tags: ['App'],
-    category: 'Web/App',
-    image: findImage('p-yoga-app'),
-  },
-  {
-    slug: 'enterprise-erp',
-    title: 'Enterprise ERP',
-    description: 'A bespoke ERP system to streamline operations for a large manufacturing client.',
-    tags: ['Web App'],
-    category: 'AI Tools',
-    image: findImage('p-enterprise-erp'),
-  },
-  {
-    slug: 'ai-chatbot',
-    title: 'AI Chatbot',
-    description: 'AI-powered chatbot for customer support, reducing response times by 60%.',
-    tags: ['AI Tools'],
-    category: 'AI Tools',
-    image: findImage('p-ai-chatbot'),
-  },
-  {
-    slug: 'project-management-saas',
-    title: 'Project Management SaaS',
-    description: 'A multi-tenant SaaS application with core project management features.',
-    tags: ['SaaS'],
-    category: 'Web/App',
-    image: findImage('p-pm-saas'),
-  },
-  {
-    slug: 'cloud-migration-service',
-    title: 'Cloud Migration Service',
-    description: 'Seamlessly migrated a legacy enterprise system to a modern cloud infrastructure.',
-    tags: ['Cloud'],
-    category: 'AI Tools',
-    image: findImage('p-cloud-migration'),
+    title: 'AI Sales CRM & Lead Intelligence',
+    subtitle: 'AI-Powered Lead Scoring & Voice Agent Pipeline',
+    clientName: 'Proprietary Solution by Aveda Technologies',
+    location: 'Proprietary SaaS',
+    description: 'AI-driven lead qualification and sales forecasting CRM built for scaling sales teams and automating pipeline stages.',
+    tags: ['Proprietary SaaS', 'AI CRM', 'Lead Qualification', 'Voice AI Integration'],
+    category: 'SaaS & AI Tools',
+    websiteUrl: '/products',
+    isExternal: false,
+    challenge: 'Sales teams waste hours calling cold or unqualified numbers while hot prospects turn cold due to delayed initial contact.',
+    solution: 'Developed an intelligent CRM that automatically scores inbound leads, triggers AI voice or WhatsApp screening conversations, and assigns qualified meetings to sales closers.',
+    features: ['Automated Lead Intent Scoring', 'Voice AI Calling Agent Bridge', 'Visual Kanban Sales Pipeline', 'Instant WhatsApp Meeting Booking'],
+    result: 'Doubles sales team closing efficiency by ensuring closers only spend time talking to qualified, high-intent prospects.',
+    resultBadge: 'Pre-Screened Sales Calls',
+    image: {
+      id: 'ai-crm-saas',
+      description: 'AI Sales CRM & Lead Intelligence',
+      imageUrl: '/pot/ai.png',
+      imageHint: 'ai sales crm dashboard interface',
+    },
   },
 ];
 
@@ -366,15 +426,6 @@ export const blogPosts = [
     author: 'Alex Johnson',
     image: findImage('blog-marketing-strategies'),
     content: `In a crowded digital marketplace, a well-crafted marketing strategy is what separates successful brands from the rest. The foundation of any effective strategy is a deep understanding of the target audience. This involves creating detailed buyer personas based on demographics, psychographics, and behavior. Once you know who you're talking to, the next step is to define your unique value proposition (UVP). What makes your product or service different and better than the competition? This UVP should be at the core of all your messaging. A multi-channel approach is also essential. Relying on a single channel is risky; a mix of SEO, content marketing, social media, and paid advertising creates a more resilient and far-reaching strategy. Finally, every strategy must be measurable. Set clear Key Performance Indicators (KPIs) and use analytics tools to track your progress, allowing you to iterate and optimize your campaigns for better results over time.`,
-  },
-  {
-    slug: 'ai-in-political-campaigns',
-    title: 'The New Frontier: AI in Political Campaigning',
-    category: 'Political Campaign Intelligence',
-    date: '2026-07-20',
-    author: 'Elena Petrov',
-    image: findImage('service-political'),
-    content: `Artificial intelligence is revolutionizing political campaigns by enabling unprecedented levels of voter targeting, sentiment analysis, and message personalization. Campaigns can now analyze vast datasets to understand voter behavior and predict election outcomes with greater accuracy. AI-driven tools monitor social media for real-time sentiment, allowing campaigns to respond instantly to emerging narratives and counter misinformation. Furthermore, automated systems can optimize ad spend across digital platforms, ensuring that every dollar is used to its maximum potential. This data-driven approach allows for hyper-targeted outreach, delivering specific messages to key demographics. While the ethical implications are still being debated, there is no denying that AI is a powerful tool that is here to stay in the world of politics.`,
   },
 ];
 

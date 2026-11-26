@@ -37,7 +37,7 @@ export const metadata: Metadata = {
 };
 
 export default function AppDevelopmentPage() {
-  const appProjects = portfolioProjects.filter(p => ['yalla-drive', 'rozana', 'yoga-app'].includes(p.slug)).slice(0, 3);
+  const appProjects = portfolioProjects.slice(0, 3);
 
   const whatWeBuild = [
     {
@@ -256,7 +256,7 @@ export default function AppDevelopmentPage() {
             </div>
             <div className="rounded-2xl bg-white p-6 text-center border border-slate-200 shadow-xs">
               <PenTool className="mx-auto h-8 w-8 text-red-600 mb-2" />
-              <h3 className="font-soehne font-bold text-slate-900 text-xs">Award-Winning UX</h3>
+              <h3 className="font-soehne font-bold text-slate-900 text-xs">High-Conversion UX</h3>
             </div>
           </div>
 

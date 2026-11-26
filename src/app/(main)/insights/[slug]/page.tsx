@@ -26,68 +26,70 @@ interface ArticleData {
 const articlesMap: Record<string, ArticleData> = {
   'ai-innovation-engine': {
     slug: 'ai-innovation-engine',
-    category: 'Press Release',
+    category: 'Architecture Guide',
     date: 'AUGUST 06, 2026',
-    location: 'LUCKNOW & TORONTO',
-    title: "Aveda Technologies' AI-Powered Business-Aware Assurance Solution Wins Global Tech Excellence Catalyst Award",
-    lead: "Aveda Technologies (NSE: AVEDA), a premier global provider of AI automation and enterprise software solutions, announced today that its AI-powered Autonomous Operations and Business-Aware Assurance suite has been recognized with the prestigious Best Moonshot Catalyst Award at DTW Ignite 2026.",
+    location: 'LUCKNOW & NCR',
+    title: "Architecting Autonomous AI Operations & Business Workflows for Growing Companies",
+    lead: "A technical breakdown by Aveda Technologies on implementing reliable AI agents, automated WhatsApp CRM triggers, and real-time lead pipelines in modern business applications.",
     paragraphs: [
-      "Evaluated by an international panel of enterprise technology experts and AI architects, the Catalyst initiative assesses solutions based on technical innovation, real-world business impact, proof of concept, and architectural scalability. The recognition underscores Aveda Technologies' leadership in helping global organizations accelerate autonomous workflows through agentic AI and graph intelligence.",
-      "Developed as part of a multi-enterprise transformation initiative, Aveda Technologies' Business-Aware Assurance framework enables enterprises to intelligently identify, prioritize, and resolve operational bottlenecks based on customer and revenue impact rather than isolated system metrics alone. Designed to support Level 4 autonomous operations, the solution demonstrated end-to-end automation exceeding 92 percent across multiple complex operational scenarios, significantly reducing manual intervention while expanding service resilience.",
-      "As the lead systems integrator and solution orchestrator for the initiative, Aveda Technologies combined agentic AI models, graph neural networks (GNNs), digital twins, and open API frameworks to build an intelligent assurance ecosystem. The framework correlates real-time telemetry across multi-cloud and edge environments, enabling automated fault prediction, instant root-cause analysis, and predictive lead qualification at scale.",
-      "Unlike conventional monitoring tools that primarily track isolated system alerts, the Business-Aware Assurance framework connects operational events directly with business outcomes—correlating performance with revenue streams, customer satisfaction, and SLA compliance. This enables scaling businesses to prioritize remediation based on critical business impact rather than alarm volume, dramatically reducing Mean Time to Resolution (MTTR).",
-      "The recognition reinforces Aveda Technologies' industry leadership in applying AI agents, graph intelligence, and open enterprise standards to resolve real-world software challenges. By advancing business-aware assurance, Aveda Technologies continues to empower enterprises to build more intelligent, resilient, and autonomous digital ecosystems capable of delivering superior customer experiences."
+      "Modern businesses lose up to 40% of their prospective leads simply due to slow manual response times. When a potential client inquires through a website form or social media ad, every minute of delay reduces conversion likelihood. Building autonomous AI workflows bridges this gap by providing immediate, intelligent interactions without overwhelming human staff.",
+      "At Aveda Technologies, we architecture agentic AI workflows that connect customer intake channels directly to operational backends. By combining large language models with deterministic API webhooks, our systems validate lead intent, answer product queries, calculate preliminary estimates, and schedule appointments instantly.",
+      "Unlike rigid rule-based chatbots of the past, modern agentic systems utilize dynamic retrieval to understand customer nuance in multiple languages and dialects, including Hindi and English. This is particularly transformative for local sectors like solar energy, healthcare, and educational institutes.",
+      "Furthermore, our architecture prioritizes robust guardrails. When an inquiry falls outside predefined business policies or requires human judgment, the system smoothly hands off the conversation to human representatives via WhatsApp or CRM with complete conversational context.",
+      "By eliminating repetitive manual data entry, businesses can scale their customer acquisition velocity while keeping operational overhead lean and predictable."
     ],
     quotes: [
       {
         speaker: "Deepak Yadav",
-        role: "Lead Automation Architect & Technical Strategist, Aveda Technologies",
-        text: "As modern enterprise architectures grow increasingly multi-cloud and complex, scaling businesses require autonomous operations. A key challenge is correlating system telemetry with actual business outcomes. This recognition reflects our deep focus on applying agentic AI, graph intelligence, and real-time automation to help enterprise leaders eliminate operational friction."
+        role: "Automation Architect & Founder, Aveda Technologies",
+        text: "The objective of business AI is not novelty—it is tangible operational leverage. Automating first-touch inquiries and qualification allows sales teams to focus purely on high-intent closing conversations."
       },
       {
         speaker: "Raj Mani",
-        role: "Head of AI & Growth Solutions, Aveda Technologies",
-        text: "This milestone demonstrates the transformative power of unifying enterprise data with autonomous AI agents. By placing business impact at the heart of automated workflows, our solutions empower global clients to conquer cross-domain complexity and accelerate digital growth."
+        role: "Lead Systems Engineer, Aveda Technologies",
+        text: "By designing reliable webhooks between Next.js frontends and WhatsApp APIs, we build automation that works reliably 24/7 without dropped messages or data loss."
       }
     ],
-    aboutText: "Aveda Technologies is a leading AI Automation and Custom Software Development company delivering proprietary SaaS platforms, enterprise CRM/ERP systems, mobile applications, and digital transformation to global clients across India, Canada, Australia, Netherlands, and North America. With proprietary products like Marketing Automation Engine, HRMS Workplace SaaS, and AI Sales CRM, Aveda Technologies empowers businesses to scale without limits.",
+    aboutText: "Aveda Technologies is a digital engineering and business automation studio based in Lucknow, building high-performance websites, custom web applications, and WhatsApp automation workflows for solar, clean energy, restaurants, and growing enterprises.",
     image: '/ins/clean_minimalist_software_dashboard_interface_on_a_sleek.png'
   },
   'saas-innovation-award': {
     slug: 'saas-innovation-award',
-    category: 'News',
+    category: 'Engineering',
     date: 'AUGUST 04, 2026',
-    location: 'NOIDA & GLOBAL',
-    title: 'Aveda Technologies Wins Top AI Automation & SaaS Innovation Excellence Award at Tech Summit 2026',
-    lead: 'Aveda Technologies has been honored with the Top AI Automation & SaaS Innovation Award for its proprietary suite of enterprise automation tools, including Marketing Automation Engine and HRMS Workplace Management SaaS.',
+    location: 'LUCKNOW & NOIDA',
+    title: 'Building Scalable Cloud Platforms & High-Speed Multi-Tenant Web Applications',
+    lead: 'How Aveda Technologies engineers modular web platforms, custom management portals, and cloud SaaS products with Next.js, Node.js, and PostgreSQL.',
     paragraphs: [
-      'The annual Tech Summit brings together global technology leaders, enterprise developers, and AI researchers to celebrate groundbreaking advancements in business software. Aveda Technologies was selected for its revolutionary multi-channel WhatsApp automation architecture and agentic AI calling models.',
-      'The judging committee highlighted Aveda Technologies\' ability to seamlessly bridge complex backend LLM pipelines with user-friendly business dashboards, enabling non-technical teams to deploy autonomous AI agents within minutes.',
-      'With over 5 completed enterprise projects and 3 proprietary SaaS platforms deployed across global markets, Aveda Technologies continues to redefine how businesses automate customer acquisition, HR operations, and lead nurturing.'
+      'Building web applications for growing businesses demands a delicate balance between rapid time-to-market and long-term architectural stability. Choosing the wrong foundational stack often leads to costly rewrites once user traffic and data volume surge.',
+      'Our engineering approach relies on modern, battle-tested technologies: Next.js with React Server Components for rapid frontend delivery and SEO dominance, robust Node.js and TypeScript backends, and relational databases like PostgreSQL optimized with connection pooling and strict schema validation.',
+      'For platforms requiring multi-tenant separation—such as CRM systems, restaurant ordering dashboards, and renewable energy asset trackers—we implement row-level security (RLS) and strict tenant isolation to guarantee privacy and performance.',
+      'With 6+ live client platforms and 3 proprietary software solutions engineered in-house, Aveda Technologies focuses on clean code, automated backups, and developer-friendly documentation for complete client ownership.'
     ],
     quotes: [
       {
-        speaker: 'Saloni',
-        role: 'IT Head & Lead Developer, Aveda Technologies',
-        text: 'Winning this award validates our commitment to building production-ready, highly reliable AI automation systems that solve real business problems with measurable ROI.'
+        speaker: 'Deepak Yadav',
+        role: 'Technical Lead, Aveda Technologies',
+        text: 'Every line of code we write is delivered with full client ownership. We build transparent systems that our clients can confidently scale without vendor lock-in.'
       }
     ],
-    aboutText: 'Aveda Technologies delivers custom software development, AI calling agents, WhatsApp automation, web & mobile applications, and digital marketing solutions for scaling enterprises worldwide.',
+    aboutText: 'Aveda Technologies delivers custom web development, cloud dashboards, WhatsApp automation, and full-stack software solutions for businesses ready to scale.',
     image: '/ins/luxury_corporate_office_skyscraper_interior_with_glass_w.png'
   },
   'digital-transformation-report': {
     slug: 'digital-transformation-report',
-    category: 'Insight',
+    category: 'Industry Playbook',
     date: 'JULY 29, 2026',
-    location: 'LUCKNOW & GLOBAL',
-    title: 'Aveda Technologies Featured in Global Enterprise Digital Transformation Report 2026',
-    lead: 'Aveda Technologies has been featured in the 2026 Global Enterprise Digital Transformation Report as a high-growth technology partner driving AI adoption across mid-market and enterprise businesses.',
+    location: 'LUCKNOW & NCR',
+    title: 'Why Solar, EV & Local Businesses Need Integrated Websites and Automation in 2026',
+    lead: 'How clean energy providers, clinics, restaurants, and service businesses in India are eliminating manual friction through custom websites, calculators, and automated lead tracking.',
     paragraphs: [
-      'The comprehensive benchmark report analyzes over 500 technology firms worldwide, highlighting leaders in cloud engineering, AI automation, and custom SaaS architecture.',
-      'The report commended Aveda Technologies for its Website as a Service (WaaS) model and end-to-end digital engineering capabilities that accelerate time-to-market for enterprise clients by up to 60 percent.',
-      'By offering modular, scalable software architecture paired with 24/7 autonomous AI calling agents, Aveda Technologies provides a future-proof roadmap for organizations navigating rapid market shifts.'
+      'In traditional service businesses, customer acquisition is often fragmented: advertisements drive inquiries to personal phone numbers, leads are recorded in handwritten notebooks or scattered spreadsheets, and follow-ups depend on busy staff members.',
+      'A modern lead-generating website replaces this chaos with a cohesive digital system. For solar EPC contractors, an interactive savings calculator allows homeowners and factory operators to instantly project their subsidy benefits and monthly electricity savings.',
+      'When an inquiry is submitted, automated alerts notify the sales team via WhatsApp within seconds. Concurrently, the prospect receives a branded confirmation packet detailing installation timelines and subsidy requirements.',
+      'By turning a static brochure website into an active lead-capture engine, businesses consistently experience higher conversion rates, shorter sales cycles, and superior customer trust.'
     ],
-    aboutText: 'Aveda Technologies builds proprietary SaaS products and delivers enterprise technology solutions helping businesses accelerate digital growth.',
+    aboutText: 'Aveda Technologies specializes in building websites with integrated calculators, WhatsApp click-to-chat, and custom lead automation for growing Indian businesses.',
     image: '/ins/high_end_real_estate_architectural_photography_of_a_mini.png'
   },
   'whatsapp-automation-case-study': {
