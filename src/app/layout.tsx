@@ -23,6 +23,9 @@ const plusJakartaSans = Plus_Jakarta_Sans({
 
 export const metadata: Metadata = {
   metadataBase: new URL('https://www.avedatechnologies.com'),
+  alternates: {
+    canonical: './',
+  },
   title: {
     default: 'Aveda Technologies - Leading AI Automation & Software Development Company',
     template: '%s | Aveda Technologies',
