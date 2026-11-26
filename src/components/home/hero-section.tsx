@@ -91,7 +91,7 @@ export default function HeroSection() {
 
         {/* Subtitle / Description */}
         <p className="font-inter mt-6 max-w-2xl mx-auto text-base sm:text-lg lg:text-xl text-slate-300 font-normal leading-relaxed">
-          Hum Solar, EV aur Local Businesses ke liye high-converting websites, WhatsApp automation aur AI calling agents banate hain. Zyada qualified leads, kam manual kaam aur measurable growth.
+          We engineer high-converting web applications, WhatsApp automation engines, and autonomous AI agents for modern enterprises and scaling businesses—delivering qualified leads and measurable growth.
         </p>
 
         {/* Start Your Project CTA Button */}

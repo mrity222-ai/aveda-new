@@ -239,11 +239,11 @@ export function ServicesChatbot() {
     const time = new Date().toLocaleTimeString([], { hour: '2-digit', minute: '2-digit' });
 
     // 1. All Services
-    if (q.includes('all') || q.includes('service') || q.includes('kya karte') || q.includes('overview') || q.includes('help')) {
+    if (q.includes('all') || q.includes('service') || q.includes('what you do') || q.includes('capabilities') || q.includes('overview') || q.includes('help')) {
       return {
         id: `bot-${Date.now()}`,
         sender: 'bot',
-        text: "⚡ **Aveda Technologies Complete Services Portfolio**\n\n1. 💻 **Web Development & WaaS**: Next.js sites managed as a subscription product.\n2. 📱 **Mobile App Development**: Native iOS & Android apps (React Native/Flutter).\n3. 🤖 **AI & Automation**: Autonomous Voice AI calling agents & smart WhatsApp bots.\n4. 📈 **Digital Marketing & SEO**: Local Google Maps domination & 5-month search roadmaps.\n5. 🎨 **UI/UX & Design Systems**: User-centric interfaces & CRO wireframing.\n6. 🏛️ **Political Campaign AI**: Spatial voter analytics & digital narrative PR.\n7. 📦 **Enterprise SaaS Suites**: Turnkey HRMS, Sales CRM, Marketing & Voice AI.",
+        text: "⚡ **Aveda Technologies Complete Services Portfolio**\n\n1. 💻 **Web Development & WaaS**: Next.js sites managed as a subscription product.\n2. 📱 **Mobile App Development**: Native iOS & Android apps (React Native/Flutter).\n3. 🤖 **AI & Automation**: Autonomous Voice AI calling agents & smart WhatsApp bots.\n4. 📈 **Digital Marketing & SEO**: High-ROI performance marketing & technical search roadmaps.\n5. 🎨 **UI/UX & Design Systems**: User-centric interfaces & CRO wireframing.\n6. 📦 **Enterprise SaaS Suites**: Turnkey HRMS, Sales CRM, and Automation Engines.",
         serviceKey: 'Web Development & WaaS',
         links: [
           { label: 'View All Services Page', href: '/services' },

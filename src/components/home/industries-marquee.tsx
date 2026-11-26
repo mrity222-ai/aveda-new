@@ -96,7 +96,7 @@ export default function IndustriesMarquee() {
           </span>
         </h2>
         <p className="font-inter text-slate-950 text-xs sm:text-sm max-w-2xl mx-auto leading-relaxed">
-          Specialized in <strong>Solar & Clean Energy</strong>, <strong>Restaurants & Cloud Kitchens</strong>, and <strong>Fintech & SaaS Platforms</strong>. Aur bhi industries ke liye custom software, websites aur AI automation solutions.
+          Specialized in <strong>Solar & Clean Energy</strong>, <strong>Restaurants & Cloud Kitchens</strong>, and <strong>Fintech & SaaS Platforms</strong>, delivering custom software engineering and enterprise automation across diverse global sectors.
         </p>
       </div>
 
